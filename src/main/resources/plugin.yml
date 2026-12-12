@@ -1,0 +1,8 @@
+name: Mostro
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  mostro:
+    description: Spawns a giant, super fast monster that destroys everything around it.
+    usage: /mostro
